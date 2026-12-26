@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="screenshot/TUP_Vertikal copy.png" alt="Deskripsi Gambar" width="300" height="300" />
+<img src="docsscreenshot/TUP_Vertikal copy.png" alt="Deskripsi Gambar" width="300" height="300" />
 
 <br><br>
 
