@@ -1,15 +1,33 @@
-# LAPORAN PRAKTIKUM 12
-## Testing dan Optimisasi Performa Project Inventaris
+# LAPORAN PRAKTIKUM
 
-**Mata Kuliah:** Perancangan dan Pemrograman Web  
-**Nama:** Andini Pratiwi  
-**NIM:** 103122400060  
-**Kelas:** SE-08-02  
-**Program Studi:** S1 Software Engineering  
-**Telkom University Purwokerto**  
-**Tahun Akademik:** 2026/2027
+*Disusun untuk memenuhi Tugas Laporan Praktikum Mata Kuliah Perancangan dan Pemrograman Web*
+
+<br><br>
+
+<img src="screenshot/TUP_Vertikal copy.png" alt="Deskripsi Gambar" width="300" height="300" />
+
+<br><br>
+
+**Disusun oleh :**
+
+| Nama | NIM |
+|---|---|
+| Andini Pratiwi | 103122400060 |
+
+<br><br>
+
+### PROGRAM STUDI S1 SOFTWARE ENGINEERING
+### TELKOM UNIVERSITY PURWOKERTO
+### 2026 / 2027
+
+</div>
+
+<br>
 
 ---
+
+# LAPORAN PRAKTIKUM 12
+## Testing dan Optimisasi Performa Project Inventaris
 
 ## 1. Gambaran Praktikum
 
