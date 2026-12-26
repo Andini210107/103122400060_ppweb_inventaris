@@ -88,8 +88,8 @@ Setelah memeriksa data yang dihasilkan, pengguna menyimpan produk melalui tombol
 | 1 | Backend berhasil dijalankan | Berhasil |
 | 2 | Fitur AI menerima deskripsi produk | Berhasil |
 | 3 | AI menghasilkan draf produk | Berhasil |
-| 4 | Hasil AI mengisi formulir produk | [Konfirmasi sesuai pengujian] |
-| 5 | Produk hasil AI tersimpan | [Konfirmasi sesuai pengujian] |
+| 4 | Hasil AI mengisi formulir produk | [ Berhasil ] |
+| 5 | Produk hasil AI tersimpan | [ Berhasil ] |
 
 ## 6. Kesimpulan
 
