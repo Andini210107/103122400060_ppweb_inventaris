@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="docsscreenshot/TUP_Vertikal copy.png" alt="Deskripsi Gambar" width="300" height="300" />
+<img src="docs/screenshots/TUP_Vertikal copy.png" alt="Deskripsi Gambar" width="300" height="300" />
 
 <br><br>
 
@@ -43,7 +43,7 @@ Contoh konfigurasi:
 GEMINI_API_KEY="ISI_DENGAN_API_KEY_MILIK_SENDIRI"
 ```
 
-![Screenshot 1 - Konfigurasi API key tanpa menampilkan nilai rahasia](screenshot/modul-13/01-konfigurasi.png)
+![Screenshot 1 - Konfigurasi API key tanpa menampilkan nilai rahasia](docs/screenshots/modul-13/01-konfigurasi.png)
 
 ## 3. Implementasi Backend
 
@@ -67,19 +67,19 @@ Contoh prompt:
 
 > Indomie goreng rasa rendang, harga 3500, stok 120 bungkus.
 
-![Screenshot 2 - Fitur AI menghasilkan draf](screenshot/modul-13/02-ai-generate.png)
+![Screenshot 2 - Fitur AI menghasilkan draf](docs/screenshots/modul-13/02-ai-generate.png)
 
 ### 4.2 Form Terisi Otomatis
 
 Setelah proses AI berhasil, hasil draf digunakan untuk mengisi kolom data produk. Pengguna tetap perlu memeriksa hasil sebelum menyimpannya.
 
-![Screenshot 3 - Form produk terisi otomatis](screenshot/modul-13/03-form-terisi.png)
+![Screenshot 3 - Form produk terisi otomatis](docs/screenshots/modul-13/03-form-terisi.png)
 
 ### 4.3 Menyimpan Produk Hasil AI
 
 Setelah memeriksa data yang dihasilkan, pengguna menyimpan produk melalui tombol **Tambah Produk**. Produk kemudian diperiksa pada daftar produk.
 
-![Screenshot 4 - Produk hasil AI tersimpan](screenshot/modul-13/04-produk-tersimpan.png)
+![Screenshot 4 - Produk hasil AI tersimpan](docs/screenshots/modul-13/04-produk-tersimpan.png)
 
 ## 5. Hasil Pengujian
 
@@ -96,5 +96,3 @@ Setelah memeriksa data yang dihasilkan, pengguna menyimpan produk melalui tombol
 Fitur AI Gemini berhasil diintegrasikan ke aplikasi Inventaris Web. Pengguna dapat memberikan deskripsi produk dalam bentuk teks dan memperoleh draf data produk dari AI. Hasil AI perlu diperiksa kembali oleh pengguna sebelum disimpan ke database.
 
 ---
-
-**Keamanan:** Jangan memasukkan API key asli ke screenshot, laporan, atau GitHub. Jika API key pernah terunggah atau terkirim ke pihak lain, cabut key tersebut dan buat key pengganti.

@@ -48,10 +48,3 @@ npm run dev
 ```
 
 10. Buka `http://localhost:5173`.
-
-## Catatan penting
-
-- Jangan membagikan file `.env` atau API key Gemini.
-- Modul AI memerlukan `GEMINI_API_KEY` dari Google AI Studio di `.env` backend.
-- Periksa `GEMINI_MODEL` di `.env.example`; jika model default tidak tersedia pada akun/API saat pengujian, ganti dengan model Gemini yang tersedia di Google AI Studio.
-- Jangan memakai screenshot atau hasil pengujian mahasiswa lain sebagai bukti pribadi.
